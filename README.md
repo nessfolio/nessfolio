@@ -9,7 +9,7 @@
 <div>
 <h3>About Me:</h3>
 <ul>
-<li>💻 Full-stack Developer</li>
+<li>💻 Full-stack Engineer</li>
 <li>🔝 I’m looking to collaborate on some interesting project</li>
 </ul>
 
