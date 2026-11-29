@@ -1,4 +1,4 @@
-<h1>Hello, I’m Sadyrov Nurbek @nessfolio</h1>
+<h1>Hello, I’m Nurbek Sadyrov @nessfolio</h1>
 
 <br>
 
